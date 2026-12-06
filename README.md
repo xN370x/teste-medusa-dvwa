@@ -1,6 +1,5 @@
 # teste-medusa-dvwa
-Testando o Medusa no Kali Linux contra o login do DVWA
-# teste-medusa-dvwa
+Testando o Medusa no Kali Linux contra Metasploitable
 
 Acompanhei as aulas do desafio e fui montando o laboratório aqui no computador, seguindo os passos do curso no VirtualBox em rede host-only, com o Kali Linux e o Metasploitable alvo (`192.168.56.101`) 
 
